@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+
+# Word lock / temp files
+~$*
+
+# Never commit API keys — keep secrets in web/.env.local (already ignored in web/.gitignore)
+.env
+.env.local
+.env.*.local
